@@ -1,8 +1,8 @@
 {
-  "tag": "v1.0.161",
-  "code": 161,
-  "apk": "https://github.com/goo62/harugyeol-releases/releases/download/v1.0.161/harugyeol.apk",
+  "tag": "v1.0.163",
+  "code": 163,
+  "apk": "https://github.com/goo62/harugyeol-releases/releases/download/v1.0.163/harugyeol.apk",
   "page": "https://github.com/goo62/harugyeol-releases/releases/latest",
-  "notes": "Publish verified web versions through the existing releases repository",
-  "at": "2026-11-29T16:41:36Z"
+  "notes": "앱 내장 화면으로 열고 기존 기록 이동과 알림 지원",
+  "at": "2026-11-29T18:05:43Z"
 }
