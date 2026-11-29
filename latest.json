@@ -1,8 +1,8 @@
 {
-  "tag": "v1.0.160",
-  "code": 160,
-  "apk": "https://github.com/goo62/harugyeol-releases/releases/download/v1.0.160/harugyeol.apk",
+  "tag": "v1.0.161",
+  "code": 161,
+  "apk": "https://github.com/goo62/harugyeol-releases/releases/download/v1.0.161/harugyeol.apk",
   "page": "https://github.com/goo62/harugyeol-releases/releases/latest",
-  "notes": "Fix Android calendar widget list loading",
-  "at": "2026-11-24T02:27:43Z"
+  "notes": "Publish verified web versions through the existing releases repository",
+  "at": "2026-11-29T16:41:36Z"
 }
