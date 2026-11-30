@@ -1,8 +1,8 @@
 {
-  "tag": "v1.0.163",
-  "code": 163,
-  "apk": "https://github.com/goo62/harugyeol-releases/releases/download/v1.0.163/harugyeol.apk",
+  "tag": "v1.0.165",
+  "code": 165,
+  "apk": "https://github.com/goo62/harugyeol-releases/releases/download/v1.0.165/harugyeol.apk",
   "page": "https://github.com/goo62/harugyeol-releases/releases/latest",
-  "notes": "앱 내장 화면으로 열고 기존 기록 이동과 알림 지원",
-  "at": "2026-11-29T18:05:43Z"
+  "notes": "계정 전환 즉시 이전 일정과 알림 해제, 백업 및 기록 합치기 개선",
+  "at": "2026-11-30T12:43:20Z"
 }
