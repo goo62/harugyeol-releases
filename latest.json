@@ -1,8 +1,8 @@
 {
-  "tag": "v1.0.165",
-  "code": 165,
-  "apk": "https://github.com/goo62/harugyeol-releases/releases/download/v1.0.165/harugyeol.apk",
+  "tag": "v1.0.166",
+  "code": 166,
+  "apk": "https://github.com/goo62/harugyeol-releases/releases/download/v1.0.166/harugyeol.apk",
   "page": "https://github.com/goo62/harugyeol-releases/releases/latest",
-  "notes": "계정 전환 즉시 이전 일정과 알림 해제, 백업 및 기록 합치기 개선",
-  "at": "2026-11-30T12:43:20Z"
+  "notes": "Open the Android home screen after a successful password unlock",
+  "at": "2026-11-30T13:15:27Z"
 }
