@@ -1,8 +1,8 @@
 {
-  "tag": "v1.0.173",
-  "code": 173,
-  "apk": "https://github.com/goo62/harugyeol-releases/releases/download/v1.0.173/harugyeol.apk",
+  "tag": "v1.0.174",
+  "code": 174,
+  "apk": "https://github.com/goo62/harugyeol-releases/releases/download/v1.0.174/harugyeol.apk",
   "page": "https://github.com/goo62/harugyeol-releases/releases/latest",
-  "notes": "홈 일정 바로 저장에서 중복 방지와 선택한 시간 변경",
-  "at": "2026-12-02T18:19:32Z"
+  "notes": "카톡과 녹음에서 날짜가 바뀐 기존 일정만 선택해 옮기기",
+  "at": "2026-12-02T18:40:28Z"
 }
