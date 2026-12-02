@@ -1,8 +1,8 @@
 {
-  "tag": "v1.0.167",
-  "code": 167,
-  "apk": "https://github.com/goo62/harugyeol-releases/releases/download/v1.0.167/harugyeol.apk",
+  "tag": "v1.0.168",
+  "code": 168,
+  "apk": "https://github.com/goo62/harugyeol-releases/releases/download/v1.0.168/harugyeol.apk",
   "page": "https://github.com/goo62/harugyeol-releases/releases/latest",
-  "notes": "Summarize Korean chat messages into concise calendar titles",
-  "at": "2026-11-30T14:55:54Z"
+  "notes": "Add a dated notebook, appointment time changes and spendable budget",
+  "at": "2026-12-02T16:33:01Z"
 }
