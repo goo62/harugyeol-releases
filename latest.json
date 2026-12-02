@@ -1,8 +1,8 @@
 {
-  "tag": "v1.0.171",
-  "code": 171,
-  "apk": "https://github.com/goo62/harugyeol-releases/releases/download/v1.0.171/harugyeol.apk",
+  "tag": "v1.0.172",
+  "code": 172,
+  "apk": "https://github.com/goo62/harugyeol-releases/releases/download/v1.0.172/harugyeol.apk",
   "page": "https://github.com/goo62/harugyeol-releases/releases/latest",
-  "notes": "Select calendar appointments from recorded notes using the recording date",
-  "at": "2026-12-02T17:35:56Z"
+  "notes": "녹음 일정 중복 방지 및 기존 일정 시간만 변경",
+  "at": "2026-12-02T17:58:37Z"
 }
