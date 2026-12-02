@@ -1,8 +1,8 @@
 {
-  "tag": "v1.0.172",
-  "code": 172,
-  "apk": "https://github.com/goo62/harugyeol-releases/releases/download/v1.0.172/harugyeol.apk",
+  "tag": "v1.0.173",
+  "code": 173,
+  "apk": "https://github.com/goo62/harugyeol-releases/releases/download/v1.0.173/harugyeol.apk",
   "page": "https://github.com/goo62/harugyeol-releases/releases/latest",
-  "notes": "녹음 일정 중복 방지 및 기존 일정 시간만 변경",
-  "at": "2026-12-02T17:58:37Z"
+  "notes": "홈 일정 바로 저장에서 중복 방지와 선택한 시간 변경",
+  "at": "2026-12-02T18:19:32Z"
 }
