@@ -1,8 +1,8 @@
 {
-  "tag": "v1.0.170",
-  "code": 170,
-  "apk": "https://github.com/goo62/harugyeol-releases/releases/download/v1.0.170/harugyeol.apk",
+  "tag": "v1.0.171",
+  "code": 171,
+  "apk": "https://github.com/goo62/harugyeol-releases/releases/download/v1.0.171/harugyeol.apk",
   "page": "https://github.com/goo62/harugyeol-releases/releases/latest",
-  "notes": "Organize Korean voice notes offline and extract essentials for bulk schedules",
-  "at": "2026-12-02T17:17:14Z"
+  "notes": "Select calendar appointments from recorded notes using the recording date",
+  "at": "2026-12-02T17:35:56Z"
 }
