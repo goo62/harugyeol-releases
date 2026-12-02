@@ -1,8 +1,8 @@
 {
-  "tag": "v1.0.168",
-  "code": 168,
-  "apk": "https://github.com/goo62/harugyeol-releases/releases/download/v1.0.168/harugyeol.apk",
+  "tag": "v1.0.169",
+  "code": 169,
+  "apk": "https://github.com/goo62/harugyeol-releases/releases/download/v1.0.169/harugyeol.apk",
   "page": "https://github.com/goo62/harugyeol-releases/releases/latest",
-  "notes": "Add a dated notebook, appointment time changes and spendable budget",
-  "at": "2026-12-02T16:33:01Z"
+  "notes": "Record and replay device-local audio clips in notebook entries",
+  "at": "2026-12-02T16:54:07Z"
 }
