@@ -1,8 +1,8 @@
 {
-  "tag": "v1.0.177",
-  "code": 177,
-  "apk": "https://github.com/goo62/harugyeol-releases/releases/download/v1.0.177/harugyeol.apk",
+  "tag": "v1.0.178",
+  "code": 178,
+  "apk": "https://github.com/goo62/harugyeol-releases/releases/download/v1.0.178/harugyeol.apk",
   "page": "https://github.com/goo62/harugyeol-releases/releases/latest",
-  "notes": "카톡 약속 취소와 날짜 변경을 안드로이드에서 개별 확인",
-  "at": "2026-12-02T19:37:53Z"
+  "notes": "Sync business-day recurring payments with harung Site",
+  "at": "2026-12-04T03:03:27Z"
 }
